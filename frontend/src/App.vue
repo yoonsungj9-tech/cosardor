@@ -108,7 +108,7 @@ export default {
     loadKakaoMap() {
       // 카카오맵 API 스크립트 로드
       const script = document.createElement('script');
-      script.src = 'https://dapi.kakao.com/v2/maps/sdk.js?appkey=YOUR_KAKAO_API_KEY&libraries=services';
+      script.src = 'https://dapi.kakao.com/v2/maps/sdk.js?appkey=f7fe92005ca62890bdb1f2edc77f2796&libraries=services';
       script.onload = () => {
         this.initMap();
       };
